@@ -4,7 +4,9 @@ on:
   schedule:
     - cron: "0 3 * * *" # todo dia, 3h UTC
   workflow_dispatch: # botão "Run workflow" na aba Actions
-
+  push:
+    branches:
+      - main
 permissions:
   contents: write
 
