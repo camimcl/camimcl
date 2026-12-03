@@ -1,7 +1,7 @@
 ## Hello, I'm Camile Marcele! 👋
 
-### Computer Science Student 
-### 📫Find me: mcamileparaujo@gmail.com 
+### Computer Science Student · Agentic AI & Quality Engineering
+### 📫 Find me: mcamileparaujo@gmail.com
 ### Languages: :us: | 🇧🇷
 
 ### Connect with me:
@@ -9,31 +9,59 @@
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camile-marcele-b98632290/)
 <br>
 
+### About me
+I'm a Computer Science student  in Recife, working where **backend, software quality and AI** meet: I like building AI agents and proving, with tests, that they work.
+
+- 🧪 **Quality Engineering internship at AI/R (Compass UOL):** built and evaluated AI agents in Python with Amazon Bedrock and AgentCore, RAG with Knowledge Bases, golden datasets, DeepEval metrics and red teaming.
+- 🤖 **Deloitte Agentic AI Bootcamp:** multi-agent system with LangGraph where the code validates every option and the LLM only chooses and explains. Our team scored 99.09 in the official round.
+- 📈 **Classic ML:** XGBoost with temporal validation and SHAP explanations, and a load-testing platform that predicts system degradation before it happens.
+- 💡 I like to think problems through before coding, I'm very cooperative, and I'm always open to advice and new opportunities. I'm also curious about cybersecurity.
+
 ###
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berilovania/berilovania/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/berilovania/berilovania/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/berilovania/berilovania/output/pacman-contribution-graph.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/camimcl/camimcl/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/camimcl/camimcl/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/camimcl/camimcl/output/pacman-contribution-graph.svg">
 </picture>
 ###
 
 ### Tech Stack
-<a href="https://www.java.com/en/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-plain-wordmark.svg" alt="Java" width="65" height="65"/></a>
-<a href="https://spring.io/projects/spring-boot"><img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original-wordmark.svg" alt="Spring Boot" width="65" height="65"/></a>
-<a href="https://www.mysql.com/"><img src="https://user-images.githubusercontent.com/25181517/183896128-ec99105a-ec1a-4d85-b08b-1aa1620b2046.png" alt="MYSQL" width="60" height="60"/></a>
-<a href=""><img src="https://avatars.githubusercontent.com/u/18133?s=200&v=4" alt="Git" width="50" height="50"/></a>
-<a href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" alt="JavaScript" width="50" height="50"/></a>
-<a href ="https://ubuntu.com/download"><img src ="https://user-images.githubusercontent.com/25181517/186884153-99edc188-e4aa-4c84-91b0-e2df260ebc33.png" alt="Ubuntu" width="50" height="50"/></a>
-<a href="https://unity.com/pt"><img src="https://user-images.githubusercontent.com/25181517/193427941-9437dbbe-376f-40dc-9573-0ef5c02a26a7.png" height="50" width="50" alt="Unity"/></a>
-<a href="https://www.jetbrains.com/pt-br/idea/"><img src="https://user-images.githubusercontent.com/25181517/192108890-200809d1-439c-4e23-90d3-b090cf9a4eea.png" alt="Intellij" height="50" width="50"/></a>
-<a href=""><img src="https://user-images.githubusercontent.com/25181517/121405384-444d7300-c95d-11eb-959f-913020d3bf90.png" alt="C#" height="50" width="50"/></a>
 
-#### Now I'm in the learning process and I like to think and elaborate a lot when solving problems. I want to work as a Back-end developer. Furthermore, I am very cooperative and am always looking for advice and new opportunities. I also have a great interest and curiosity in the field of AI and cybersecurity, still learning, but I would love to work in the area and help contribute with creative solutions and ideas.
+**Languages**<br>
+[![Languages](https://skillicons.dev/icons?i=py,java,js,ts,cs)](https://skillicons.dev)
+
+**Backend & Data**<br>
+[![Backend](https://skillicons.dev/icons?i=fastapi,spring,postgres,mysql,sqlite)](https://skillicons.dev)
+
+**AI, Agents & Evaluation**<br>
+[![scikit-learn](https://skillicons.dev/icons?i=sklearn)](https://skillicons.dev)<br>
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-FF9900?style=for-the-badge&logoColor=white)
+![DeepEval](https://img.shields.io/badge/DeepEval-6C47FF?style=for-the-badge&logoColor=white)
+![promptfoo](https://img.shields.io/badge/promptfoo-111111?style=for-the-badge&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-FF0D57?style=for-the-badge&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+
+**Testing & Quality**<br>
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![JSON Schema](https://img.shields.io/badge/JSON_Schema-000000?style=for-the-badge&logo=json&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black)
+
+**Frontend**<br>
+[![Frontend](https://skillicons.dev/icons?i=react,vite,tailwind)](https://skillicons.dev)
+
+**Cloud, DevOps & Tools**<br>
+[![Tools](https://skillicons.dev/icons?i=aws,docker,nginx,githubactions,git,github,linux,vscode,idea,unity)](https://skillicons.dev)
+
 <br>
-
 
 |GITHUB STATS|MOST USED LANGUAGES|
 |:---:|:---:|
-|[![camimcl github stats](https://github-readme-stats.vercel.app/api?username=camimcl&hide=issues&count_private=true&show_icons=true&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)|[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=camimcl&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)|
-
-
+|![camimcl github stats](./profile/stats.svg)|![Top Langs](./profile/top-langs.svg)|
