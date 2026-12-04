@@ -13,7 +13,7 @@
 I'm a Computer Science student  in Recife, working where **backend, software quality and AI** meet: I like building AI agents and proving, with tests, that they work.
 
 - 🧪 **Quality Engineering internship at AI/R (Compass UOL):** built and evaluated AI agents in Python with Amazon Bedrock and AgentCore, RAG with Knowledge Bases, golden datasets, DeepEval metrics and red teaming.
-- 🤖 **Deloitte Agentic AI Bootcamp:** multi-agent system with LangGraph where the code validates every option and the LLM only chooses and explains. Our team scored 99.09 in the official round.
+- 🤖 **Deloitte Agentic AI Bootcamp:** multi-agent system with LangGraph where the code validates every option and the LLM only chooses and explains. 
 - 📈 **Classic ML:** XGBoost with temporal validation and SHAP explanations, and a load-testing platform that predicts system degradation before it happens.
 - 💡 I like to think problems through before coding, I'm very cooperative, and I'm always open to advice and new opportunities. I'm also curious about cybersecurity.
 
